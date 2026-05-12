@@ -1,0 +1,1 @@
+SELECT * FROM lost_and_found_db.items;
